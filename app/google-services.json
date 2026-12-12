@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "471481988474",
+    "firebase_url": "https://data-1bc56-default-rtdb.firebaseio.com",
+    "project_id": "data-1bc56",
+    "storage_bucket": "data-1bc56.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:471481988474:android:70628e7272035410cf92c3",
+        "android_client_info": {
+          "package_name": "bunyodjon.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPpEyC3CdVPwd8k3bXNX-8jSIKbffbEAs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:471481988474:android:5a09c1dfaba897c1cf92c3",
+        "android_client_info": {
+          "package_name": "sbsvsukahw.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPpEyC3CdVPwd8k3bXNX-8jSIKbffbEAs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

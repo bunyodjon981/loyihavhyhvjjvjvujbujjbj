@@ -1,0 +1,6 @@
+{
+  "name": "Aloqa",
+  "description": "Firebase orqali ishlaydigan onlayn ovozli va video qo'ng'iroqlar hamda xabarlar ilovasi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

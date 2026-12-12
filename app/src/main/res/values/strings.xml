@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Aloqa</string>
+    <string name="nav_dialer">Telefon qilish</string>
+    <string name="nav_history">Tarixlar</string>
+    <string name="nav_messages">Xabarlar</string>
+    <string name="choose_number_title">Raqam tanlang</string>
+    <string name="choose_number_subtitle">Oʻz nomingizga raqam oling yoki mavjud raqamingizga kiring</string>
+    <string name="checking_number">Raqam olinmoqda…</string>
+    <string name="create_password_title">Raqamga parol yarating</string>
+    <string name="enter_password_title">Parolingizni kiriting</string>
+    <string name="btn_enter">Kirish</string>
+    <string name="btn_confirm">Tasdiqlash</string>
+    <string name="call_type_audio">Oddiy telefon</string>
+    <string name="call_type_video">Video telefon</string>
+    <string name="speaker_dictaphone">Diktafon</string>
+    <string name="mic_mute">Mikrofon</string>
+    <string name="end_call">Tugatish</string>
+    <string name="answer_call">Koʻtarish</string>
+    <string name="decline_call">Toʻxtatish</string>
+    <string name="offline_banner">Oflayn rejim — qoʻngʻiroq qilish uchun internet kerak</string>
+</resources>
